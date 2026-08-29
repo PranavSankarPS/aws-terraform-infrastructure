@@ -4,8 +4,6 @@
 *.tfstate.*
 crash.log
 
-# Terraform variables containing secrets
-*.tfvars
 
 # Terraform override files
 override.tf
