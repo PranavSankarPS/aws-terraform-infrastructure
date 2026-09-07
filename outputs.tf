@@ -1,4 +1,19 @@
 output "vpc_id" {
-  description = "VPC ID created by the VPC module"
-  value       = module.vpc.vpc_id
+  value = module.vpc.vpc_id
+}
+
+output "public_subnet_id" {
+  value = module.vpc.public_subnet_id
+}
+
+output "security_group_id" {
+  value = module.security_group.security_group_id
+}
+
+output "instance_id" {
+  value = module.ec2.instance_id
+}
+
+output "bucket_name" {
+  value = module.s3.bucket_name
 }

@@ -1,0 +1,4 @@
+output "instance_profile_name" {
+  description = "IAM Instance Profile Name"
+  value       = aws_iam_instance_profile.ec2_profile.name
+}
